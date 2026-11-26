@@ -1,0 +1,22 @@
+Xsession: X session started for root at Mon Sep 28 10:39:19 AM IST 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/0/bus
+dbus-update-activation-environment: setting DISPLAY=:10.0
+localuser:root being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+** Message: 10:39:19.804: Starting GNOME session target: gnome-session@ubuntu.target
+Xsession: X session started for root at Mon Sep 28 10:52:08 AM IST 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/0/bus
+dbus-update-activation-environment: setting DISPLAY=:10.0
+localuser:root being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+** Message: 10:52:10.006: Starting GNOME session target: gnome-session@ubuntu.target
+Xsession: X session started for root at Mon Sep 28 10:55:35 AM IST 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/0/bus
+dbus-update-activation-environment: setting DISPLAY=:10.0
+dbus-update-activation-environment: setting XDG_CURRENT_DESKTOP=ubuntu:GNOME
+localuser:root being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+** Message: 10:55:35.723: Starting GNOME session target: gnome-session@ubuntu.target

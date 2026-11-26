@@ -1,0 +1,510 @@
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - * AnyDesk Linux Startup *
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - * Build 20260921130909
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - * Prefix ad
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - 
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - Command Line params: '--tray'
+   info 2026-11-03 04:40:02.241         ad   main   1908   1908                                  main - Found GLib Version: 2.88.
+   info 2026-11-03 04:40:02.253         ad   main   1908   1908                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-03 04:40:02.254         ad   main   1908   1908                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-03 04:40:02.256       ctrl   main   1908   1908                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-03 04:40:02.256       ctrl   main   1908   1908                             backtrace - Process crashed
+  crash 2026-11-03 04:40:02.256       ctrl   main   1908   1908                             backtrace - **** BACKTRACE ****
+  crash 2026-11-03 04:40:02.256       ctrl   main   1908   1908                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-03 04:40:02.256       ctrl   main   1908   1908                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-03 04:40:03.279         ad   main   2051   2051                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - * AnyDesk Linux Startup *
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - * Build 20260921130909
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - * Prefix ad
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - 
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-03 04:40:03.280         ad   main   2051   2051                                  main - Found GLib Version: 2.88.
+   info 2026-11-03 04:40:03.292         ad   main   2051   2051                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-03 04:40:03.293         ad   main   2051   2051                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-03 04:40:03.295         ch   main   2051   2051                   unix_base.x11_tools - Cannot open display
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - * AnyDesk Linux Startup *
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - * Build 20260921130909
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - * Prefix ad
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - 
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - Command Line params: '--tray'
+   info 2026-11-04 04:48:17.538         ad   main   1816   1816                                  main - Found GLib Version: 2.88.
+   info 2026-11-04 04:48:17.551         ad   main   1816   1816                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-04 04:48:17.551         ad   main   1816   1816                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-04 04:48:17.553       ctrl   main   1816   1816                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-04 04:48:17.553       ctrl   main   1816   1816                             backtrace - Process crashed
+  crash 2026-11-04 04:48:17.553       ctrl   main   1816   1816                             backtrace - **** BACKTRACE ****
+  crash 2026-11-04 04:48:17.553       ctrl   main   1816   1816                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-04 04:48:17.553       ctrl   main   1816   1816                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - * AnyDesk Linux Startup *
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - * Build 20260921130909
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - * Prefix ad
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - 
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-04 04:48:18.571         ad   main   1962   1962                                  main - Found GLib Version: 2.88.
+   info 2026-11-04 04:48:18.584         ad   main   1962   1962                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-04 04:48:18.584         ad   main   1962   1962                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-04 04:48:18.585         ch   main   1962   1962                   unix_base.x11_tools - Cannot open display
+   info 2026-11-05 04:42:07.255         ad   main   1818   1818                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - * AnyDesk Linux Startup *
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - * Build 20260921130909
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - * Prefix ad
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - 
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - Command Line params: '--tray'
+   info 2026-11-05 04:42:07.256         ad   main   1818   1818                                  main - Found GLib Version: 2.88.
+   info 2026-11-05 04:42:07.269         ad   main   1818   1818                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-05 04:42:07.270         ad   main   1818   1818                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-05 04:42:07.271       ctrl   main   1818   1818                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-05 04:42:07.272       ctrl   main   1818   1818                             backtrace - Process crashed
+  crash 2026-11-05 04:42:07.272       ctrl   main   1818   1818                             backtrace - **** BACKTRACE ****
+  crash 2026-11-05 04:42:07.272       ctrl   main   1818   1818                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-05 04:42:07.272       ctrl   main   1818   1818                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-05 04:42:08.289         ad   main   1962   1962                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - * AnyDesk Linux Startup *
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - * Build 20260921130909
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - * Prefix ad
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - 
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-05 04:42:08.290         ad   main   1962   1962                                  main - Found GLib Version: 2.88.
+   info 2026-11-05 04:42:08.303         ad   main   1962   1962                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-05 04:42:08.303         ad   main   1962   1962                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-05 04:42:08.305         ch   main   1962   1962                   unix_base.x11_tools - Cannot open display
+   info 2026-11-06 04:42:24.381         ad   main   1816   1816                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - * AnyDesk Linux Startup *
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - * Build 20260921130909
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - * Prefix ad
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - 
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - Command Line params: '--tray'
+   info 2026-11-06 04:42:24.382         ad   main   1816   1816                                  main - Found GLib Version: 2.88.
+   info 2026-11-06 04:42:24.395         ad   main   1816   1816                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-06 04:42:24.395         ad   main   1816   1816                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-06 04:42:24.397       ctrl   main   1816   1816                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-06 04:42:24.397       ctrl   main   1816   1816                             backtrace - Process crashed
+  crash 2026-11-06 04:42:24.397       ctrl   main   1816   1816                             backtrace - **** BACKTRACE ****
+  crash 2026-11-06 04:42:24.397       ctrl   main   1816   1816                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-06 04:42:24.397       ctrl   main   1816   1816                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - * AnyDesk Linux Startup *
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - * Build 20260921130909
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - * Prefix ad
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - 
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-06 04:42:25.416         ad   main   1962   1962                                  main - Found GLib Version: 2.88.
+   info 2026-11-06 04:42:25.428         ad   main   1962   1962                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-06 04:42:25.429         ad   main   1962   1962                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-06 04:42:25.430         ch   main   1962   1962                   unix_base.x11_tools - Cannot open display
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                                  main - * AnyDesk Linux Startup *
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                                  main - * Build 20260921130909
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                                  main - * Prefix ad
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-16 04:43:55.591         ad   main   5907   5907                                  main - 
+   info 2026-11-16 04:43:55.592         ad   main   5907   5907                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-16 04:43:55.592         ad   main   5907   5907                                  main - Command Line params: '--tray'
+   info 2026-11-16 04:43:55.592         ad   main   5907   5907                                  main - Found GLib Version: 2.88.
+   info 2026-11-16 04:43:55.604         ad   main   5907   5907                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-16 04:43:55.605         ad   main   5907   5907                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-16 04:43:55.607       ctrl   main   5907   5907                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-16 04:43:55.607       ctrl   main   5907   5907                             backtrace - Process crashed
+  crash 2026-11-16 04:43:55.607       ctrl   main   5907   5907                             backtrace - **** BACKTRACE ****
+  crash 2026-11-16 04:43:55.607       ctrl   main   5907   5907                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-16 04:43:55.607       ctrl   main   5907   5907                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - * AnyDesk Linux Startup *
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - * Build 20260921130909
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - * Prefix ad
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - 
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-16 04:43:56.625         ad   main   6052   6052                                  main - Found GLib Version: 2.88.
+   info 2026-11-16 04:43:56.638         ad   main   6052   6052                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-16 04:43:56.638         ad   main   6052   6052                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-16 04:43:56.640         ch   main   6052   6052                   unix_base.x11_tools - Cannot open display
+   info 2026-11-17 04:41:20.650         ad   main   1981   1981                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-17 04:41:20.650         ad   main   1981   1981                                  main - * AnyDesk Linux Startup *
+   info 2026-11-17 04:41:20.650         ad   main   1981   1981                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-17 04:41:20.650         ad   main   1981   1981                                  main - * Build 20260921130909
+   info 2026-11-17 04:41:20.650         ad   main   1981   1981                                  main - * Prefix ad
+   info 2026-11-17 04:41:20.651         ad   main   1981   1981                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-17 04:41:20.651         ad   main   1981   1981                                  main - 
+   info 2026-11-17 04:41:20.651         ad   main   1981   1981                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-17 04:41:20.651         ad   main   1981   1981                                  main - Command Line params: '--tray'
+   info 2026-11-17 04:41:20.651         ad   main   1981   1981                                  main - Found GLib Version: 2.88.
+   info 2026-11-17 04:41:20.668         ad   main   1981   1981                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-17 04:41:20.669         ad   main   1981   1981                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-17 04:41:20.672       ctrl   main   1981   1981                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-17 04:41:20.672       ctrl   main   1981   1981                             backtrace - Process crashed
+  crash 2026-11-17 04:41:20.672       ctrl   main   1981   1981                             backtrace - **** BACKTRACE ****
+  crash 2026-11-17 04:41:20.672       ctrl   main   1981   1981                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-17 04:41:20.673       ctrl   main   1981   1981                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - * AnyDesk Linux Startup *
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - * Build 20260921130909
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - * Prefix ad
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - 
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-17 04:41:21.697         ad   main   2042   2042                                  main - Found GLib Version: 2.88.
+   info 2026-11-17 04:41:21.712         ad   main   2042   2042                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-17 04:41:21.712         ad   main   2042   2042                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-17 04:41:21.714         ch   main   2042   2042                   unix_base.x11_tools - Cannot open display
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - * AnyDesk Linux Startup *
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - * Build 20260921130909
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - * Prefix ad
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - 
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - Command Line params: '--tray'
+   info 2026-11-17 05:32:59.480         ad   main   5874   5874                                  main - Found GLib Version: 2.88.
+   info 2026-11-17 05:32:59.497         ad   main   5874   5874                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-17 05:32:59.498         ad   main   5874   5874                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-17 05:32:59.499       ctrl   main   5874   5874                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-17 05:32:59.499       ctrl   main   5874   5874                             backtrace - Process crashed
+  crash 2026-11-17 05:32:59.499       ctrl   main   5874   5874                             backtrace - **** BACKTRACE ****
+  crash 2026-11-17 05:32:59.499       ctrl   main   5874   5874                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-17 05:32:59.499       ctrl   main   5874   5874                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - * AnyDesk Linux Startup *
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - * Build 20260921130909
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - * Prefix ad
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - 
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-17 05:33:00.524         ad   main   5941   5941                                  main - Found GLib Version: 2.88.
+   info 2026-11-17 05:33:00.538         ad   main   5941   5941                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-17 05:33:00.538         ad   main   5941   5941                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-17 05:33:00.540         ch   main   5941   5941                   unix_base.x11_tools - Cannot open display
+   info 2026-11-18 04:31:21.620         ad   main   1967   1967                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - * AnyDesk Linux Startup *
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - * Build 20260921130909
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - * Prefix ad
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - 
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - Command Line params: '--tray'
+   info 2026-11-18 04:31:21.621         ad   main   1967   1967                                  main - Found GLib Version: 2.88.
+   info 2026-11-18 04:31:21.635         ad   main   1967   1967                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-18 04:31:21.636         ad   main   1967   1967                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-18 04:31:21.637       ctrl   main   1967   1967                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-18 04:31:21.638       ctrl   main   1967   1967                             backtrace - Process crashed
+  crash 2026-11-18 04:31:21.638       ctrl   main   1967   1967                             backtrace - **** BACKTRACE ****
+  crash 2026-11-18 04:31:21.638       ctrl   main   1967   1967                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-18 04:31:21.638       ctrl   main   1967   1967                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-18 04:31:22.662         ad   main   2033   2033                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - * AnyDesk Linux Startup *
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - * Build 20260921130909
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - * Prefix ad
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - 
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-18 04:31:22.663         ad   main   2033   2033                                  main - Found GLib Version: 2.88.
+   info 2026-11-18 04:31:22.678         ad   main   2033   2033                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-18 04:31:22.678         ad   main   2033   2033                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-18 04:31:22.679         ch   main   2033   2033                   unix_base.x11_tools - Cannot open display
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - * AnyDesk Linux Startup *
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - * Build 20260921130909
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - * Prefix ad
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - 
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - Command Line params: '--tray'
+   info 2026-11-19 05:00:57.526         ad   main   2141   2141                                  main - Found GLib Version: 2.88.
+   info 2026-11-19 05:00:57.543         ad   main   2141   2141                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-19 05:00:57.544         ad   main   2141   2141                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-19 05:00:57.547       ctrl   main   2141   2141                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-19 05:00:57.547       ctrl   main   2141   2141                             backtrace - Process crashed
+  crash 2026-11-19 05:00:57.547       ctrl   main   2141   2141                             backtrace - **** BACKTRACE ****
+  crash 2026-11-19 05:00:57.547       ctrl   main   2141   2141                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-19 05:00:57.547       ctrl   main   2141   2141                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-19 05:00:58.595         ad   main   2394   2394                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-19 05:00:58.595         ad   main   2394   2394                                  main - * AnyDesk Linux Startup *
+   info 2026-11-19 05:00:58.595         ad   main   2394   2394                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-19 05:00:58.595         ad   main   2394   2394                                  main - * Build 20260921130909
+   info 2026-11-19 05:00:58.595         ad   main   2394   2394                                  main - * Prefix ad
+   info 2026-11-19 05:00:58.596         ad   main   2394   2394                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-19 05:00:58.596         ad   main   2394   2394                                  main - 
+   info 2026-11-19 05:00:58.596         ad   main   2394   2394                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-19 05:00:58.596         ad   main   2394   2394                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-19 05:00:58.596         ad   main   2394   2394                                  main - Found GLib Version: 2.88.
+   info 2026-11-19 05:00:58.610         ad   main   2394   2394                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-19 05:00:58.610         ad   main   2394   2394                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-19 05:00:58.612         ch   main   2394   2394                   unix_base.x11_tools - Cannot open display
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - * AnyDesk Linux Startup *
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - * Build 20260921130909
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - * Prefix ad
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - 
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - Command Line params: '--tray'
+   info 2026-11-19 12:00:07.713         ad   main   2075   2075                                  main - Found GLib Version: 2.88.
+   info 2026-11-19 12:00:07.729         ad   main   2075   2075                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-19 12:00:07.730         ad   main   2075   2075                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-19 12:00:07.733       ctrl   main   2075   2075                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-19 12:00:07.733       ctrl   main   2075   2075                             backtrace - Process crashed
+  crash 2026-11-19 12:00:07.733       ctrl   main   2075   2075                             backtrace - **** BACKTRACE ****
+  crash 2026-11-19 12:00:07.733       ctrl   main   2075   2075                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-19 12:00:07.733       ctrl   main   2075   2075                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - * AnyDesk Linux Startup *
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - * Build 20260921130909
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - * Prefix ad
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - 
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-19 12:00:08.781         ad   main   2324   2324                                  main - Found GLib Version: 2.88.
+   info 2026-11-19 12:00:08.796         ad   main   2324   2324                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-19 12:00:08.796         ad   main   2324   2324                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-19 12:00:08.798         ch   main   2324   2324                   unix_base.x11_tools - Cannot open display
+   info 2026-11-20 04:55:53.695         ad   main   2302   2302                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - * AnyDesk Linux Startup *
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - * Build 20260921130909
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - * Prefix ad
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - 
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - Command Line params: '--tray'
+   info 2026-11-20 04:55:53.696         ad   main   2302   2302                                  main - Found GLib Version: 2.88.
+   info 2026-11-20 04:55:53.708         ad   main   2302   2302                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-20 04:55:53.709         ad   main   2302   2302                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-20 04:55:53.711       ctrl   main   2302   2302                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-20 04:55:53.712       ctrl   main   2302   2302                             backtrace - Process crashed
+  crash 2026-11-20 04:55:53.712       ctrl   main   2302   2302                             backtrace - **** BACKTRACE ****
+  crash 2026-11-20 04:55:53.712       ctrl   main   2302   2302                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-20 04:55:53.712       ctrl   main   2302   2302                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - * AnyDesk Linux Startup *
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - * Build 20260921130909
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - * Prefix ad
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - 
+   info 2026-11-20 04:55:54.736         ad   main   2364   2364                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-20 04:55:54.737         ad   main   2364   2364                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-20 04:55:54.737         ad   main   2364   2364                                  main - Found GLib Version: 2.88.
+   info 2026-11-20 04:55:54.751         ad   main   2364   2364                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-20 04:55:54.751         ad   main   2364   2364                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-20 04:55:54.753         ch   main   2364   2364                   unix_base.x11_tools - Cannot open display
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - * AnyDesk Linux Startup *
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - * Build 20260921130909
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - * Prefix ad
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - 
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - Command Line params: '--tray'
+   info 2026-11-23 04:51:02.755         ad   main   2233   2233                                  main - Found GLib Version: 2.88.
+   info 2026-11-23 04:51:02.770         ad   main   2233   2233                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-23 04:51:02.771         ad   main   2233   2233                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-23 04:51:02.774       ctrl   main   2233   2233                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-23 04:51:02.775       ctrl   main   2233   2233                             backtrace - Process crashed
+  crash 2026-11-23 04:51:02.775       ctrl   main   2233   2233                             backtrace - **** BACKTRACE ****
+  crash 2026-11-23 04:51:02.775       ctrl   main   2233   2233                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-23 04:51:02.775       ctrl   main   2233   2233                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - * AnyDesk Linux Startup *
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - * Build 20260921130909
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - * Prefix ad
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - 
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-23 04:51:03.799         ad   main   2410   2410                                  main - Found GLib Version: 2.88.
+   info 2026-11-23 04:51:03.814         ad   main   2410   2410                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-23 04:51:03.814         ad   main   2410   2410                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-23 04:51:03.816         ch   main   2410   2410                   unix_base.x11_tools - Cannot open display
+   info 2026-11-24 04:53:47.691         ad   main   2293   2293                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-24 04:53:47.691         ad   main   2293   2293                                  main - * AnyDesk Linux Startup *
+   info 2026-11-24 04:53:47.691         ad   main   2293   2293                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-24 04:53:47.691         ad   main   2293   2293                                  main - * Build 20260921130909
+   info 2026-11-24 04:53:47.691         ad   main   2293   2293                                  main - * Prefix ad
+   info 2026-11-24 04:53:47.691         ad   main   2293   2293                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-24 04:53:47.692         ad   main   2293   2293                                  main - 
+   info 2026-11-24 04:53:47.692         ad   main   2293   2293                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-24 04:53:47.692         ad   main   2293   2293                                  main - Command Line params: '--tray'
+   info 2026-11-24 04:53:47.692         ad   main   2293   2293                                  main - Found GLib Version: 2.88.
+   info 2026-11-24 04:53:47.707         ad   main   2293   2293                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-24 04:53:47.707         ad   main   2293   2293                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-24 04:53:47.710       ctrl   main   2293   2293                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-24 04:53:47.711       ctrl   main   2293   2293                             backtrace - Process crashed
+  crash 2026-11-24 04:53:47.711       ctrl   main   2293   2293                             backtrace - **** BACKTRACE ****
+  crash 2026-11-24 04:53:47.711       ctrl   main   2293   2293                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-24 04:53:47.711       ctrl   main   2293   2293                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - * AnyDesk Linux Startup *
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - * Build 20260921130909
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - * Prefix ad
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - 
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-24 04:53:48.736         ad   main   2423   2423                                  main - Found GLib Version: 2.88.
+   info 2026-11-24 04:53:48.750         ad   main   2423   2423                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-24 04:53:48.751         ad   main   2423   2423                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-24 04:53:48.752         ch   main   2423   2423                   unix_base.x11_tools - Cannot open display
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - * AnyDesk Linux Startup *
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - * Build 20260921130909
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - * Prefix ad
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - 
+   info 2026-11-25 04:55:25.670         ad   main   1993   1993                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-25 04:55:25.671         ad   main   1993   1993                                  main - Command Line params: '--tray'
+   info 2026-11-25 04:55:25.671         ad   main   1993   1993                                  main - Found GLib Version: 2.88.
+   info 2026-11-25 04:55:25.685         ad   main   1993   1993                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-25 04:55:25.686         ad   main   1993   1993                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-25 04:55:25.688       ctrl   main   1993   1993                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-25 04:55:25.688       ctrl   main   1993   1993                             backtrace - Process crashed
+  crash 2026-11-25 04:55:25.688       ctrl   main   1993   1993                             backtrace - **** BACKTRACE ****
+  crash 2026-11-25 04:55:25.688       ctrl   main   1993   1993                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-25 04:55:25.689       ctrl   main   1993   1993                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - * AnyDesk Linux Startup *
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - * Build 20260921130909
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - * Prefix ad
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - 
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-25 04:55:26.713         ad   main   2349   2349                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-25 04:55:26.714         ad   main   2349   2349                                  main - Found GLib Version: 2.88.
+   info 2026-11-25 04:55:26.728         ad   main   2349   2349                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-25 04:55:26.728         ad   main   2349   2349                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-25 04:55:26.729         ch   main   2349   2349                   unix_base.x11_tools - Cannot open display
+   info 2026-11-26 04:35:06.239         ad   main   6206   6206                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - * AnyDesk Linux Startup *
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - * Build 20260921130909
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - * Prefix ad
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - 
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - Command Line params: '--tray'
+   info 2026-11-26 04:35:06.240         ad   main   6206   6206                                  main - Found GLib Version: 2.88.
+   info 2026-11-26 04:35:06.253         ad   main   6206   6206                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-26 04:35:06.253         ad   main   6206   6206                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-26 04:35:06.255       ctrl   main   6206   6206                   unix_base.x11_tools - Cannot open display
+  crash 2026-11-26 04:35:06.256       ctrl   main   6206   6206                             backtrace - Process crashed
+  crash 2026-11-26 04:35:06.256       ctrl   main   6206   6206                             backtrace - **** BACKTRACE ****
+  crash 2026-11-26 04:35:06.256       ctrl   main   6206   6206                             backtrace - **** END BACKTRACE ****
+  crash 2026-11-26 04:35:06.256       ctrl   main   6206   6206                     eh.handler_impl_t - Abnormal program termination.
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                         impl_selector - using avx2
+ * * * * * * * * * * * * * * * * * *
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - * AnyDesk Linux Startup *
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - * Version 8.1.0 (release/linux_8.1.0 bf0cc51dc758665001abd8d1b5aadc0f767c78a2)
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - * Build 20260921130909
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - * Prefix ad
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - * Copyright (C) 2026 AnyDesk Software GmbH *
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - 
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - Distribution Info: Ubuntu 26.04.1 LTS
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - Command Line params: '--crash-handler trace=/root/.anydesk/anydesk.trace'
+   info 2026-11-26 04:35:07.280         ad   main   6398   6398                                  main - Found GLib Version: 2.88.
+   info 2026-11-26 04:35:07.294         ad   main   6398   6398                       app.common_path - user_data_dir = /root/.anydesk, logged_in_user_data_dir = /root/.anydesk, current_home = /root
+
+   info 2026-11-26 04:35:07.294         ad   main   6398   6398                       app.common_path - initialized user = /root/.anydesk, system = /etc/anydesk
+explode 2026-11-26 04:35:07.296         ch   main   6398   6398                   unix_base.x11_tools - Cannot open display
