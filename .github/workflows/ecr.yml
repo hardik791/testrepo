@@ -1,7 +1,7 @@
       - name: Build Docker image
         run: |
-          docker build -t ${{ steps.login-ecr.outputs.registry }}/testrepo:latest .
+          docker build -t ${{ steps.login-ecr.outputs.registry }}/testyrepo:latest .
 
       - name: Push Docker image to ECR
         run: |
-          docker push ${{ steps.login-ecr.outputs.registry }}/testrepo:latest
+          docker push ${{ steps.login-ecr.outputs.registry }}/testyrepo:latest
