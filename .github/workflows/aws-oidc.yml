@@ -1,5 +1,4 @@
-
-name: GitHub to S3 Deployment
+name: GitHub to CodeCommit Sync
 
 on:
   push:
@@ -11,42 +10,26 @@ permissions:
   contents: read
 
 jobs:
-  AWS-Authentication:
+  sync-to-codecommit:
     runs-on: ubuntu-latest
 
     steps:
-      # Step 1: Checkout GitHub repository
-      - name: Checkout code
+      - name: Checkout GitHub code
         uses: actions/checkout@v4
 
-      # Step 2: Configure AWS credentials using OIDC
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: arn:aws:iam::872927006383:role/GitHub-OIDC-Deploy-Role
           aws-region: ap-south-1
 
-      # Step 3: Verify AWS identity
-      - name: Verify AWS identity
-        run: aws sts get-caller-identity
-
-      # Step 4: Upload index.html to S3
-      - name: Upload index.html to S3
-        env:
-          S3_BUCKET_NAME: ${{ vars.S3_BUCKET_NAME }}
+      - name: Configure CodeCommit Git credentials
         run: |
-          if [ -z "$S3_BUCKET_NAME" ]; then
-            echo "Error: S3_BUCKET_NAME variable is missing"
-            exit 1
-          fi
+          git config --global credential.helper '!aws codecommit credential-helper $@'
+          git config --global credential.UseHttpPath true
 
-          aws s3 cp ./index.html \
-            s3://$S3_BUCKET_NAME/index.html \
-            --content-type "text/html"
-
-      # Step 5: Verify uploaded file
-      - name: Verify S3 upload
-        env:
-          S3_BUCKET_NAME: ${{ vars.S3_BUCKET_NAME }}
+      - name: Push code to CodeCommit
         run: |
-          aws s3 ls s3://$S3_BUCKET_NAME/index.html
+          git remote add codecommit https://git-codecommit.ap-south-1.amazonaws.com/v1/repos/github-to-codecommit
+
+          git push codecommit HEAD:refs/heads/main
