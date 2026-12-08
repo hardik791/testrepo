@@ -1,0 +1,27 @@
+name: Deploy
+on:
+  push:
+    branches: [main]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::872927006383:role/GitHub-OIDC-Deploy-Role
+          aws-region: ap-south-1
+      - uses: aws-actions/amazon-ecr-login@v2
+        id: ecr
+      - name: Build and push to ECR
+        run: |
+          IMAGE=${{ steps.ecr.outputs.registry }}/ecrtest:latest
+          docker build -t $IMAGE .
+          docker push $IMAGE
+      - name: Deploy to ECS
+        run: |
+          aws ecs update-service --cluster testcluster --service tasktest-service-dc64ehiw --desired-count 1 --force-new-deployment
+          aws ecs wait services-stable --cluster testcluster --services tasktest-service-dc64ehiw
